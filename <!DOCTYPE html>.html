@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Menu de Acessibilidade</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <nav id="menu-acessibilidade" aria-label="Menu de Acessibilidade">
+        <button id="botao-aumentar" class="botao-acessibilidade" title="Aumentar texto">A+</button>
+        <button id="botao-diminuir" class="botao-acessibilidade" title="Diminuir texto">A-</button>
+        <button id="botao-voz" class="botao-acessibilidade" title="Ouvir texto">Ler Texto 🔊</button>
+    </nav>
+
+    <main id="conteudo-principal">
+        <h1>Acessibilidade na Web</h1>
+        <p>Este é um texto de exemplo para testar as funções do menu. Você pode aumentar ou diminuir o tamanho desta fonte ou clicar no botão de voz para ouvir a leitura deste parágrafo.</p>
+    </main>
+
+    <script src="controle.js"></script>
+</body>
+</html>
